@@ -1,1 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Order of Magnitude Estimate Calculator</title>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Nunito:wght@400;600&display=swap"
+    rel="stylesheet">
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    </head>
 
+    <body>
+        <h1> Cloudy Estimate Calculator</h1>
+        <p>Let's estimate the total water in all clouds above the earth at any moment!</p>
+        <p>We will use the formula: <br>
+        Total Water = Surface Area of Earth * Fraction of Cloud Cover * Average Cloud Thickness * Average Water Density</p>
+        <p>Adjust the parameters below to see how they affect the total water estimate.</p>
+        <div class="count-display">
+            <span id="count">5 * 10^14 m^2</span>
+            <span class="label">Surface Area of Earth</span>
+        </div>
+        <div class="buttons">
+            <button id="decrease surface area">Decrease (1 * 10^13 m^2)</button>
+            <button id="increase surface area">Increase (1 * 10^13 m^2)</button>
+        </div>
+
+        <div class="count-display">
+            <span id="count">0.65</span>
+            <span class="label">Fraction of Cloud Cover</span>
+        </div>
+        <div class="buttons">
+            <button id="decrease cloud cover">Decrease (0.05)</button>
+            <button id="increase cloud cover">Increase (0.05)</button>
+        </div>
+
+        <div class="count-display">
+            <span id="count">1,000 m</span>
+            <span class="label">Average Cloud Thickness</span>
+        </div>
+        <div class="buttons">
+            <button id="decrease cloud thickness">Decrease (100 m)</button>
+            <button id="increase cloud thickness">Increase (100 m)</button>
+        </div>
+
+        <div class="count-display">
+            <span id="count">0.5 g/m<sup>3</sup></span>
+            <span class="label">Average Water Density</span>
+        </div>
+        <div class="buttons">
+            <button id="decrease water density">Decrease (0.1 g/m<sup>3</sup>)</button>
+            <button id="increase water density">Increase (0.1 g/m<sup>3</sup>)</button>
+        </div>
+
+        <div class="result">
+            <div class="divider"></div>
+            <div class="buttons">
+                <button id="calculate total water">Calculate Total Water</button>
+            </div>
+            <h2>Total Water in Clouds Estimate:</h2>
+            <p id="result">1.625 * 10^17 g</p>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
